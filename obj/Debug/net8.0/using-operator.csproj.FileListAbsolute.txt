@@ -1,0 +1,14 @@
+D:\Test\using-operator\using-operator\bin\Debug\net8.0\using-operator.exe
+D:\Test\using-operator\using-operator\bin\Debug\net8.0\using-operator.deps.json
+D:\Test\using-operator\using-operator\bin\Debug\net8.0\using-operator.runtimeconfig.json
+D:\Test\using-operator\using-operator\bin\Debug\net8.0\using-operator.dll
+D:\Test\using-operator\using-operator\bin\Debug\net8.0\using-operator.pdb
+D:\Test\using-operator\using-operator\obj\Debug\net8.0\using-operator.GeneratedMSBuildEditorConfig.editorconfig
+D:\Test\using-operator\using-operator\obj\Debug\net8.0\using-operator.AssemblyInfoInputs.cache
+D:\Test\using-operator\using-operator\obj\Debug\net8.0\using-operator.AssemblyInfo.cs
+D:\Test\using-operator\using-operator\obj\Debug\net8.0\using-operator.csproj.CoreCompileInputs.cache
+D:\Test\using-operator\using-operator\obj\Debug\net8.0\using-operator.dll
+D:\Test\using-operator\using-operator\obj\Debug\net8.0\refint\using-operator.dll
+D:\Test\using-operator\using-operator\obj\Debug\net8.0\using-operator.pdb
+D:\Test\using-operator\using-operator\obj\Debug\net8.0\using-operator.genruntimeconfig.cache
+D:\Test\using-operator\using-operator\obj\Debug\net8.0\ref\using-operator.dll
